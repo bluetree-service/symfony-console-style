@@ -229,8 +229,6 @@ class MultiSelect
             );
 
             $lines = $this->renderListWithSelection($dataList, $cursor, $selectedOptions, $locked);
-
-            \usleep(100000);
         }
 
         $this->cursor = $cursor;

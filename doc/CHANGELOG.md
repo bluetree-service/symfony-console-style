@@ -1,6 +1,10 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## 0.8.3.0 - 2026-12-23
+### Fixed
+* `MultiSelect` reacts to keys immediately, removed 0.1s delay after each key
+
 ## 0.8.2.0 - 2026-10-14
 ### Fixed
 * redrawn list rows clear rest of line, shorter row left part of previous one on screen
